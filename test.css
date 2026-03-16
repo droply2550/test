@@ -1,0 +1,28 @@
+.banner{
+height:400px;
+background:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+}
+
+.banner h1{
+background:rgba(0,0,0,0.6);
+padding:20px;
+border-radius:10px;
+}
+
+footer{
+background:#222;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+footer i{
+font-size:24px;
+margin:10px;
+color:white;
+}

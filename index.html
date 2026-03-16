@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Movie Website</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="test.css">
+
+<style>
+
+
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+<div class="container">
+
+<a class="navbar-brand" href="#footer">
+<img src="https://www.spu.ac.th/wp-content/uploads/2024/12/new_logo_spu05.png" height="40">
+</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item dropdown">
+
+<a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+ภาพยนตร์
+</a>
+
+<ul class="dropdown-menu">
+
+<li><a class="dropdown-item" href="#movie1">ล้วงลับเวทีลวง</a></li>
+<li><a class="dropdown-item" href="#movie2">เซลล์ขยันพันธุ์เดือด</a></li>
+<li><a class="dropdown-item" href="#movie3">Gundam Seed Freedom</a></li>
+</ul>
+
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#about">เกี่ยวกับเรา</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contact">ติดต่อเรา</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+
+<!-- Banner -->
+
+<section class="banner">
+
+<h1>รวมภาพยนตร์ยอดนิยมแห่งปี</h1>
+
+</section>
+
+<!-- About -->
+
+<section id="about" class="container mt-5">
+
+<h2 class="text-center mb-4">เกี่ยวกับเรา</h2>
+
+<p class="text-center">
+
+เว็บไซต์นี้จัดทำขึ้นเพื่อรวบรวมข้อมูลภาพยนตร์
+แนะนำหนังใหม่และหนังยอดนิยม
+สำหรับผู้ที่รักการดูภาพยนตร์
+
+</p>
+
+</section>
+
+
+<!-- Movie Cards -->
+
+<section id="movies">
+
+<h2 class="text-center mb-4">ภาพยนตร์</h2>
+
+<div class="row">
+
+<!-- Card 1 -->
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://picsum.photos/300/200?1" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h5>ล้วงลับเวทีลวง</h5>
+
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#movie1">
+ดูรายละเอียด
+</button>
+
+</div>
+</div>
+</div>
+
+<!-- Card 2 -->
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://picsum.photos/300/200?2" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h5>เซลล์ขยันพันธุ์เดือด</h5>
+
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#movie2">
+ดูรายละเอียด
+</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- Card 3 -->
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://picsum.photos/300/200?3" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h5>Gundam Seed Freedom</h5>
+
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#movie3">
+ดูรายละเอียด
+</button>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+
+<!-- Modal 1 -->
+
+<div class="modal fade" id="movie1">
+<div class="modal-dialog">
+<div class="modal-content">
+
+<div class="modal-header">
+<h5 class="modal-title">ล้วงลับเวทีลวง</h5>
+<button class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+
+
+<p><b>ผู้กำกับ :</b> ตัวอย่าง ผู้กำกับ</p>
+<p><b>นักแสดง :</b> A B C</p>
+
+<p>
+เรื่องราวของการสืบสวนเบื้องหลังเวทีการแสดง
+ที่เต็มไปด้วยปริศนาและความลับ
+</p>
+
+</div>
+
+</div>
+</div>
+</div>
+<!-- Modal 2 -->
+
+<div class="modal fade" id="movie2">
+<div class="modal-dialog">
+<div class="modal-content">
+
+<div class="modal-header">
+<h5 class="modal-title">เซลล์ขยันพันธุ์เดือด</h5>
+<button class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+
+
+<p><b>ผู้กำกับ :</b> ตัวอย่าง ผู้กำกับ</p>
+<p><b>นักแสดง :</b> A B C</p>
+
+<p>
+เรื่องราวของการสืบสวนเบื้องหลังเวทีการแสดง
+ที่เต็มไปด้วยปริศนาและความลับ
+</p>
+
+</div>
+
+</div>
+</div>
+</div>
+<!-- Modal 3 -->
+
+<div class="modal fade" id="movie3">
+<div class="modal-dialog">
+<div class="modal-content">
+
+<div class="modal-header">
+<h5 class="modal-title">Gundam Seed Freedom</h5>
+<button class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+
+
+
+<p><b>ผู้กำกับ:</b> ตัวอย่าง ผู้กำกับ</p>
+<p><b>นักแสดง:</b> A B C</p>
+
+<p>
+เรื่องราวของการสืบสวนเบื้องหลังเวทีการแสดง
+ที่เต็มไปด้วยปริศนาและความลับ
+</p>
+
+</div>
+
+</div>
+</div>
+</div>
+
+</section>
+
+
+
+<!-- Contact -->
+
+<section id="contact" class="container mt-5">
+
+<h2 class="text-center mb-4">ติดต่อเรา</h2>
+
+<form>
+
+<div class="mb-3">
+<label>ชื่อ-นามสกุล</label>
+<input type="text" class="form-control">
+</div>
+
+<div class="mb-3">
+<label>อีเมล</label>
+<input type="email" class="form-control">
+</div>
+
+<div class="mb-3">
+<label>ข้อความ</label>
+<textarea class="form-control"></textarea>
+</div>
+
+<button class="btn btn-success">ส่งข้อมูล</button>
+
+</form>
+
+</section>
+
+
+<!-- Footer -->
+<section id="footer">
+<footer class="mt-5">
+
+<div>
+
+<a href="https://facebook.com"><i class="fab fa-facebook"></i></a>
+<a href="https://instagram.com"><i class="fab fa-instagram"></i></a>
+<a href="https://line.me"><i class="fab fa-line"></i></a>
+
+</div>
+
+<p class="mt-3">
+© 2025 Movie By 68074788
+</p>
+
+</footer>
+
+</section>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
